@@ -41,7 +41,7 @@
     "@docusaurus/types": "3.10.2",
     "@tsconfig/strictest": "2.0.9",
     "@types/react": "19.3.3",
-    "discord-api-types": "0.38.60",
+    "discord-api-types": "0.38.62",
     "eslint": "9.39.5",
     "eslint-config-promise": "github:promise/eslint-config",
     "typescript": "6.0.3",
