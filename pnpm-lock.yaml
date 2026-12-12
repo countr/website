@@ -247,8 +247,8 @@ importers:
         version: 9.0.1
     devDependencies:
       '@cloudflare/workers-types':
-        specifier: 5.20261205.1
-        version: 5.20261205.1
+        specifier: 5.20261207.1
+        version: 5.20261207.1
       '@docusaurus/module-type-aliases':
         specifier: 3.10.2
         version: 3.10.2(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.26))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(postcss@8.5.26)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(supports-color@10.2.2)
@@ -997,9 +997,6 @@ packages:
     engines: {node: '>=16'}
     cpu: [x64]
     os: [win32]
-
-  '@cloudflare/workers-types@5.20261205.1':
-    resolution: {integrity: sha512-6TPtZEco0Ez3ZVBLf0wf3dz1ZZhTNUmRQS/sO8poe7Q9wx9N7I3/NFdBw+yzFbzM4XDU0XsHEYtBGWrtzE9xxQ==}
 
   '@cloudflare/workers-types@5.20261207.1':
     resolution: {integrity: sha512-VTDKl/dJDuNCBNEu95D1CPEV+y69Ak3lFw2xdgVyv29zHjGPYJrPbVN0fKqtPx6rUUjOhWVcOOZhN9ieixLq3Q==}
@@ -7955,8 +7952,6 @@ snapshots:
 
   '@cloudflare/workerd-windows-64@1.20261207.1':
     optional: true
-
-  '@cloudflare/workers-types@5.20261205.1': {}
 
   '@cloudflare/workers-types@5.20261207.1': {}
 
