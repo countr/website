@@ -1,7 +1,7 @@
 {
   "extends": [
     "github>promise/renovate-config:fully-automated-repository",
-    "github>promise/renovate-config:force-node-version(22)"
+    "github>promise/renovate-config:force-node-version(26)"
   ],
   "packageRules": [
     {

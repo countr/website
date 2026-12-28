@@ -1,7 +1,7 @@
 import type { RESTGetAPIInviteResult } from "discord-api-types/rest/v10";
 
 export interface APIServerData {
-  members: number;
+  members: null | number;
   name: string;
 }
 
@@ -18,8 +18,8 @@ export const onRequest: PagesFunction<never, "serverInvite", never> = async requ
 
   const content = JSON.stringify({
     name: data.guild.name,
-    members: data.approximate_member_count,
-  } as APIServerData);
+    members: data.approximate_member_count ?? null,
+  } satisfies APIServerData);
 
   return new Response(content, {
     headers: {

@@ -2,7 +2,7 @@ import React from "react";
 import ReactPlayer from "react-player/youtube";
 import styles from "./ResponsiveLazyPlayer.module.css";
 
-export default function ResponsivePlayer({ url, front = false, start, loopAfter }: { front: boolean; loopAfter?: number; start?: number; url: string }): JSX.Element {
+export default function ResponsivePlayer({ url, front, start, loopAfter }: { front: boolean; loopAfter?: number; start?: number; url: string }): JSX.Element {
   return (
     <div className={styles.wrapper}>
       <ReactPlayer
