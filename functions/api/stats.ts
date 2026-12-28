@@ -2,8 +2,8 @@ const cacheTtl = 60 * 60;
 
 export interface APIStats {
   count: number;
-  guilds: number;
-  ranking: number;
+  guilds: null | number;
+  ranking: null | number;
   users: number;
 }
 
@@ -16,7 +16,7 @@ export const onRequest: PagesFunction<Partial<Record<"COUNTR_STATS_ENDPOINT" | "
     guilds: guilds === null ? null : Math.floor(guilds / 100) * 100,
     ranking,
     users: Math.floor(users / 100_000) * 100_000,
-  } as APIStats);
+  } satisfies APIStats);
 
   return new Response(content, {
     headers: {
